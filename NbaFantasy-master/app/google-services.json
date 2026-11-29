@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504365254427",
+    "project_id": "nbafantasyfirebase",
+    "storage_bucket": "nbafantasyfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504365254427:android:eebe0eb31a4f4be34bb5be",
+        "android_client_info": {
+          "package_name": "com.example.nbafantasy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfQy4hlnYa9wI4Li2p-flsI4WFDQ8fexg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
